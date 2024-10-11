@@ -142,5 +142,5 @@ Os usuarios {Nome.xxxx} e {Nome.yyyy} vão lutar, confirma?(s/n):
 
 
 
-
+***
 
